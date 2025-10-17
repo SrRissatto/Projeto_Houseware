@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crie sua conta - DS Auto Shop</title>
+    <link rel="stylesheet" href="../static/register.css">
+    <link href="https://fonts.googleapis.com/css2?family=Alan+Sans&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="login-container">
+        <div class="btn-voltar">
+            <a href="../template/Login.html">
+                <button class="back-btn" type="button">←</button>
+            </a>
+        </div>
+        <h2>Crie sua conta</h2>
+        <form action="/login" method="post">
+            <p>Digite seu Nome</p>
+            <input type="text" class="input-field" placeholder="Nome" name="nome" required>
+            <p>Digite seu Cpf</p>
+            <input type="text" class="input-field" placeholder="Cpf" name="cpf" required>
+            <p>Digite seu Email</p>
+            <input type="email" class="input-field" placeholder="Email" name="email" required>
+            <p>Digite sua senha</p>
+            <input type="password" class="input-field" placeholder="Senha" name="senha" required>
+
+            <div class="btn">
+                <button class="login-btn" type="submit">Cadastrar</button>
+            </div>
+
+        </form>
+    </div>
+
+</body>
+
+</html>

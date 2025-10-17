@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recuperar senha - DS Auto Shop</title>
+    <link rel="stylesheet" href="../static/senha-reset.css">
+    <link href="https://fonts.googleapis.com/css2?family=Alan+Sans&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="login-container">
+
+        <div class="btn-voltar">
+            <a href="../template/Login.html">
+                <button class="back-btn" type="button">←</button>
+            </a>
+        </div>
+
+        <h2>Nova Senha</h2>
+        <form action="/login" method="post">
+            <p>Digite nova senha</p>
+            <input type="password" class="input-field" placeholder="Senha" name="senha" required>
+            <p>Repita nova senha</p>
+            <input type="password" class="input-field" placeholder="Repita a Senha" name="novaSenha" required>
+
+            <div class="btn">
+                <button class="Confirm-btn" type="submit">Confirmar</button>
+            </div>
+
+        </form>
+    </div>
+
+</body>
+
+</html>

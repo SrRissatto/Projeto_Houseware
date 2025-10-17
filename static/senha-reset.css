@@ -1,0 +1,84 @@
+* {
+    font-family: 'Alan Sans', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Alan Sans', sans-serif;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-image: url(/img/foto_login.jpg);
+    background-size: auto;
+}
+
+.login-container {
+    background: white;
+    padding: 100px;
+    border-radius: 18px;
+    box-shadow: 0 8px 6px rgba(0, 0, 0, 0.1);
+    width: 600px;
+    height: 550px;
+}
+
+input {
+    background: #333;
+    color: white;
+}
+
+input::placeholder {
+    color: #c9c6c6;
+}
+
+h2 {
+    font-size: 45px;
+    text-align: center;
+    margin-bottom: 70px;
+}
+
+p {
+    font-size: large;
+    text-align: left;
+}
+
+.input-field {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0 25px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.Confirm-btn {
+    font-size: 15px;
+    font-weight: 700;
+    padding: 10px;
+    transition: all 0.3s ease;
+    margin: 20px;
+    border: 2px;
+    border-radius: 10px;
+    box-shadow: 2px 2px;
+    background:  #dddddd;
+    cursor: pointer;
+}
+
+.Confirm-btn:hover {
+    background: #fd4d18;
+}
+
+.btn {
+    text-align: center;
+}
+
+.back-btn {
+    font-size: 20px;
+    border: none;
+    background: transparent;
+    color: #333;
+    cursor: pointer;
+}

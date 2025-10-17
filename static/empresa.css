@@ -1,0 +1,132 @@
+* { /* tag universal. altera o arquivo todo */
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+} 
+
+:root { /* "clamp" é a propriedade de tamanho da tela, primeiro valor é o tamanho mínimo. valor em vw, é o valor que ideal. ultimo valor é o máximo. */
+    --tamanho-fonte-base: clamp(14px, 2.5vw, 16px);
+    --tamanho-fonte-titulo-principal: clamp(24px, 5vw, 32px);
+    --tamanho-fonte-titulo-secao: clamp(20px, 4vw, 28px);
+    --tamanho-fonte-titulo-card: clamp(16px, 3vw, 20px);
+
+    --espacamento-muito-pequeno: clamp(4px, 1vw, 8px);
+    --espacamento-pequeno: clamp(8px, 2vw, 16px);
+    --espacamento-medio: clamp(16px, 3vw, 24px);
+    --espacamento-grande: clamp(24px, 4vw, 32px);
+    --espacamento-muito-grande: clamp(32px, 5vw, 40px);
+
+    --largura-maxima-container: min(1200px, 90vw); /* escreve como mínimo, mas é o limite máximo de pixels da tela */
+    --raio-borda: clamp(4px, 0.5vw, 8px);
+
+    --cor-primaria: #ff6a00;
+    --cor-secundaria: #28a745;
+    --cor-perigo: #dc3545;
+    --cor-cinza-claro: #6c757d;
+    --cor-cinza-fundo: #f8f9fa;
+    --cor-borda: #dee2e6;   
+}
+
+body {
+    font-family: 'Alan Sans', sans-serif;
+    font-size: var(--tamanho-fonte-base);
+    line-height: 1.6;
+    color: #333;
+    background: #fff;
+    align-items: center;
+    border: 20px;
+}
+
+img {
+    margin: 0 50px;
+}
+
+.grifado {
+    background: #ecdc5d;
+    font-weight: 600;
+    padding: 2px 4px;
+    border-radius: 3px;
+}
+
+.container {
+    max-width: var(--largura-maxima-container);
+    margin: 0 auto;
+    padding: 0 var(--espacamento-muito-pequeno);
+}
+
+.header {
+    padding: var(--espacamento-muito-pequeno);
+    margin: 15px 15px;
+    background-color: #C1B253;
+}
+
+.hero {
+    background: var(--cor-cinza-fundo);
+    padding: var(--espacamento-muito-grande) 0;
+    text-align: center;
+    border-bottom: 1px solid var(--cor-borda);
+}
+
+.hero h2 {
+    font-size: var(--tamanho-fonte-titulo-secao);
+    margin-bottom: var(--espacamento-pequeno);
+    color: #333;
+}
+
+.hero p {
+    font-size: var(--tamanho-fonte-titulo-card);
+    margin-bottom: var(--espacamento-medio);
+}
+
+.about {
+    font-size: var(--tamanho-fonte-titulo-card);
+    padding: var(--espacamento-grande);
+}
+
+.about h3 {
+    font-size: 22px;
+    padding: var(--espacamento-pequeno);
+}
+
+.about p {
+    padding: var(--espacamento-muito-pequeno);
+}
+
+.btn-collaborators { /* Botão Colaboradores */
+    font-size: var(--tamanho-fonte-base);
+    border-radius: var(--raio-borda) 2px;
+    margin-left: 30px;
+    padding: var(--espacamento-muito-pequeno);
+    background: #dddddd;
+    font-weight: 700;
+    box-shadow: 2px 2px;
+    cursor: pointer;
+}
+
+.btn-collaborators:hover {
+    background: #fd4d18;
+}
+
+.btn-pjt { /* Botão Projeto */
+    font-size: var(--tamanho-fonte-base);
+    border-radius: var(--raio-borda) 2px;
+    margin-right: 30px;
+    padding: var(--espacamento-muito-pequeno);
+    background: #dddddd;
+    font-weight: 700;
+    box-shadow: 2px 2px;
+    cursor: pointer;
+}
+
+.btn-pjt:hover { /* trocar cor quando passar mouse por cima */
+    background: #fd4d18;
+}
+
+.footer { /* rodapé */
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 12px;
+  font-weight: 700;
+}
+

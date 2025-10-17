@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - DS Auto Shop</title>
+    <link rel="stylesheet" href="../static/login.css">
+    <link href="https://fonts.googleapis.com/css2?family=Alan+Sans&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="login-container">
+        <h2>Entre</h2>
+        <form action="/login" method="post">
+            <p>Digite seu Email</p>
+            <input type="email" class="input-field" placeholder="Email" name="email" required>
+            <p>Digite sua senha</p>
+            <input type="password" class="input-field" placeholder="Senha" name="senha" required>
+
+            <div class="btn">
+                <button class="login-btn" type="submit">Entrar</button>
+
+                <a href="/template/register.html">
+                    <button class="register-btn" type="button">Cadastre-se</button>
+                </a>
+
+                <a href="/template/Senha-reset.html">
+                <button class="reset-btn" type="button">Esqueci a senha</button>
+                </a>
+            </div>
+
+        </form>
+    </div>
+
+</body>
+
+</html>
